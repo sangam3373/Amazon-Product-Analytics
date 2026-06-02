@@ -1,0 +1,4 @@
+- Electronics category contains most products.
+- Highly discounted products do not always have highest ratings.
+- Some categories maintain consistently strong ratings.
+- A few products have extremely high engagement.
